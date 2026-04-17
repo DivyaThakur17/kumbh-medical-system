@@ -46,3 +46,8 @@ SmartVitals uses AI and data analytics to identify high-risk individuals and pre
 * Radhika Pujari
 * Abhijeet Tambe
 * Yash Mate
+
+## 📷 Screenshots
+
+![Home Page](screenshot1.png)
+![Dashboard](screenshot2.png)  
